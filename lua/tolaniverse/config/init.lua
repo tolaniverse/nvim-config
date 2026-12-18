@@ -1,0 +1,6 @@
+require("tolaniverse.config.options")
+require("tolaniverse.config.keymaps")
+require("tolaniverse.config.diagnostics")
+require("tolaniverse.config.ui")
+require("tolaniverse.config.autocmds")
+require("tolaniverse.config.lsp")
